@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.4](https://github.com/Seldszar/Coco/compare/v1.7.3...v1.7.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* pending opt-in status ([80111c2](https://github.com/Seldszar/Coco/commit/80111c27fac55d05c21232d3e5881cb05ea3c27a))
+* refresh alarm period ([09067e5](https://github.com/Seldszar/Coco/commit/09067e57ac882ee906070a7a7fd5a802954f6a11))
+
 ## [1.7.3](https://github.com/Seldszar/Coco/compare/v1.7.2...v1.7.3) (2026-11-19)
 
 
