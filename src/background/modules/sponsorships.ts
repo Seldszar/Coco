@@ -111,6 +111,7 @@ class SponsorshipModule {
   formatSponsorshipStatus(input: string) {
     switch (input) {
       case "PENDING_CREATOR_APPROVAL":
+      case "PENDING_OPT_IN":
         return BountyStatus.Available;
 
       case "ACTIVE":
