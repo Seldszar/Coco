@@ -10,7 +10,7 @@ import { webhookModule } from "./modules/webhooks";
 
 async function refresh() {
   browser.alarms.create("refresh", {
-    delayInMinutes: 1,
+    periodInMinutes: 1,
   });
 
   let sponsorships = new Array<Sponsorship>();
